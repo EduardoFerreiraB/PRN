@@ -23,6 +23,7 @@ class TestRegistro(unittest.TestCase):
     def test_evento_grava_jsonl(self):
         idx, pasta = nova_execucao(self.tmp, "T2")
         r = Registro("R1", idx, pasta, cor=False)
+        self.addCleanup(r.fechar)
         r.evento("recebido", origem="S", sequencia=1, remetente="S", ttl=2)
         ev = ler_eventos(pasta / "logs" / "R1.jsonl")
         self.assertEqual(len(ev), 1)
@@ -52,6 +53,7 @@ class TestRegistro(unittest.TestCase):
         })
         idx, pasta = nova_execucao(self.tmp, "X")
         r = Registro("A", idx, pasta, cor=False)
+        self.addCleanup(r.fechar)
 
         ok = enviar(origem, r, cfg, montar("S", "C", 7, 2, 25.0), "B")
 
@@ -68,6 +70,7 @@ class TestRegistro(unittest.TestCase):
         cfg = Config("127.0.0.1", {"B": {"porta": 50999, "recebe_de": [], "envia_para": []}})
         idx, pasta = nova_execucao(self.tmp, "X")
         r = Registro("A", idx, pasta, cor=False)
+        self.addCleanup(r.fechar)
         self.assertFalse(enviar(sock, r, cfg, montar("S", "C", 1, 2, 25.0), "B"))
         acoes = [e["acao"] for e in ler_eventos(pasta / "logs" / "A.jsonl")]
         self.assertEqual(acoes, ["envio_tentativa", "envio_erro"])

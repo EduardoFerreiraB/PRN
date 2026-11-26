@@ -51,6 +51,9 @@ class Registro:
         self._imprimir(ev)
         return ev
 
+    def fechar(self):
+        self.arquivo.close()
+
     def _imprimir(self, ev):
         partes = [ev["horario"][11:], f"{self.no:<3}", ev["acao"]]
         if ev["sequencia"] is not None:

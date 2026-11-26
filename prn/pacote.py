@@ -48,3 +48,13 @@ def validar(dados, destino_esperado="C"):
     if pacote["destino"] != destino_esperado:
         return None, f"destino {pacote['destino']} diferente de {destino_esperado}"
     return pacote, None
+
+
+def campos_legiveis(dados):
+    try:
+        pacote = json.loads(dados.decode("utf-8"))
+    except (UnicodeDecodeError, ValueError):
+        return {}
+    if not isinstance(pacote, dict):
+        return {}
+    return {c: pacote[c] for c in ("origem", "sequencia", "ttl") if c in pacote}
