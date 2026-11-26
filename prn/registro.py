@@ -1,4 +1,5 @@
 import json
+import threading
 from datetime import datetime
 from pathlib import Path
 
@@ -36,6 +37,7 @@ class Registro:
         self.no = no
         self.id_execucao = id_execucao
         self.cor = cor
+        self._trava = threading.Lock()  # o sensor registra de duas threads
         logs = Path(pasta) / "logs"
         logs.mkdir(parents=True, exist_ok=True)
         self.arquivo = open(logs / f"{no}.jsonl", "a", encoding="utf-8")
@@ -46,9 +48,10 @@ class Registro:
               "horario": datetime.now().isoformat(timespec="milliseconds"),
               "no": self.no, "acao": acao, "origem": origem, "sequencia": sequencia,
               "remetente": remetente, "proximo": proximo, "ttl": ttl, "detalhe": detalhe}
-        self.arquivo.write(json.dumps(ev, ensure_ascii=False) + "\n")
-        self.arquivo.flush()  # grava na hora: o processo pode ser derrubado a qualquer momento
-        self._imprimir(ev)
+        with self._trava:
+            self.arquivo.write(json.dumps(ev, ensure_ascii=False) + "\n")
+            self.arquivo.flush()  # grava na hora: o processo pode ser derrubado a qualquer momento
+            self._imprimir(ev)
         return ev
 
     def fechar(self):
