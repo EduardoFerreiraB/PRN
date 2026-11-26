@@ -1,10 +1,13 @@
 import argparse
+import json
 import subprocess
 import sys
 import time
 from pathlib import Path
 
 import analisar
+from datetime import datetime
+
 from prn.registro import Registro, ler_eventos, nova_execucao
 
 RAIZ = Path(__file__).resolve().parent
@@ -55,6 +58,9 @@ def executar_teste(nome, intervalo=2.0, raiz=RAIZ / "resultados", espera_transit
     teste = TESTES[nome]
     id_execucao, pasta = nova_execucao(Path(raiz), nome)
     (pasta / "console").mkdir()
+    (pasta / "execucao.json").write_text(json.dumps({
+        "teste": nome, "intervalo": intervalo, "nos": teste["nos"],
+        "inicio": datetime.now().isoformat(timespec="milliseconds")}), encoding="utf-8")
     orq = Registro("orquestrador", id_execucao, pasta, cor=False)
     processos = {}
     try:

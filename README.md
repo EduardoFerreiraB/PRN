@@ -49,7 +49,7 @@ identificado pelo endereço e pela porta de origem do datagrama.
 | `destino` | texto, igual a `"C"` |
 | `sequencia` | inteiro ≥ 1; começa em 1 e aumenta a cada leitura |
 | `ttl` | inteiro ≥ 0. Vale 3 na geração e 2 na cópia enviada por S |
-| `temperatura_c` | número finito (entre 20,0 e 35,0, com uma casa decimal) |
+| `temperatura_c` | número finito (o sensor gera valores entre 20,0 e 35,0, com uma casa decimal) |
 
 O pacote precisa ter exatamente esses cinco campos. `true`/`false` não contam
 como número. O par `(origem, sequencia)` identifica a leitura.

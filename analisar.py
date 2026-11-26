@@ -61,11 +61,16 @@ def resumir(pasta):
     for c in descartes_por_no.values():
         descartes.update(c)
 
+    info = pasta / "execucao.json"  # gravado pelo rodar_teste.py (ausente na demo)
+    execucao = json.loads(info.read_text(encoding="utf-8")) if info.exists() else {}
+
     geradas = contar("S", "leitura_gerada")
     unicas = contar("C", "entrega_unica")
     return {
         "teste": pasta.name.split("_")[0],
         "id_execucao": pasta.name,
+        "intervalo": execucao.get("intervalo"),
+        "inicio": execucao.get("inicio"),
         "geradas": geradas,
         "unicas": unicas,
         "duplicatas_c": contar("C", "duplicata"),
@@ -104,17 +109,18 @@ def rastrear(pasta, seq):
 
 def atualizar_tabela(raiz=RAIZ / "resultados"):
     raiz = Path(raiz)
+    resumos = [json.loads(arq.read_text(encoding="utf-8")) for arq in raiz.glob("*/resumo.json")]
+    resumos.sort(key=lambda r: (r.get("inicio") or "", r["id_execucao"]))  # ordem cronológica
     mais_recente = {}
-    for arq in sorted(raiz.glob("*/resumo.json")):
-        r = json.loads(arq.read_text(encoding="utf-8"))
+    for r in resumos:
         if r["teste"] in ESPERADO:
-            mais_recente[r["teste"]] = r  # ordem alfabética = ordem cronológica
+            mais_recente[r["teste"]] = r
     linhas = [
         "# Tabela de resultados",
         "",
-        "| Teste | Execução | Geradas | Únicas em C | Duplicatas em C | Envios S/R1/R2/R3/R4 "
+        "| Teste | Execução | Intervalo | Geradas | Únicas em C | Duplicatas em C | Envios S/R1/R2/R3/R4 "
         "| Envios total | Envios sem recepção | Descartes | Taxa de entrega | Conferência |",
-        "|---|---|---|---|---|---|---|---|---|---|---|",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for teste in sorted(mais_recente):
         r = mais_recente[teste]
@@ -123,7 +129,8 @@ def atualizar_tabela(raiz=RAIZ / "resultados"):
         desc = ", ".join(f"{no}: {m.removeprefix('descarte_')}={q}"
                          for no, c in sorted(r["descartes_por_no"].items()) for m, q in c.items()) or "—"
         ok = all(c for _, _, c in comparar(r).values())
-        linhas.append(f"| {teste} | {r['id_execucao']} | {r['geradas']} | {r['unicas']} | "
+        intervalo = f"{r['intervalo']} s" if r.get("intervalo") is not None else "?"
+        linhas.append(f"| {teste} | {r['id_execucao']} | {intervalo} | {r['geradas']} | {r['unicas']} | "
                       f"{r['duplicatas_c']} | {envios} | {r['envios_total']} | {sem} | {desc} | "
                       f"{r['taxa_entrega']}% | {'OK' if ok else 'DIVERGE'} |")
     destino = raiz / "tabela_resultados.md"

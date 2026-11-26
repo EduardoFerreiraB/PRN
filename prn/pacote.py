@@ -20,7 +20,7 @@ def _inteiro(valor):
 def validar(dados, destino_esperado="C"):
     try:
         pacote = json.loads(dados.decode("utf-8"))
-    except (UnicodeDecodeError, ValueError):
+    except (UnicodeDecodeError, ValueError, RecursionError):
         return None, "não é JSON UTF-8 válido"
     if not isinstance(pacote, dict):
         return None, "JSON não é um objeto"
@@ -53,7 +53,7 @@ def validar(dados, destino_esperado="C"):
 def campos_legiveis(dados):
     try:
         pacote = json.loads(dados.decode("utf-8"))
-    except (UnicodeDecodeError, ValueError):
+    except (UnicodeDecodeError, ValueError, RecursionError):
         return {}
     if not isinstance(pacote, dict):
         return {}

@@ -37,7 +37,7 @@ class Registro:
         self.no = no
         self.id_execucao = id_execucao
         self.cor = cor
-        self._trava = threading.Lock()  # o sensor registra de duas threads
+        self._trava = threading.RLock()  # reentrante: sensor usa duas threads e o Ctrl+C pode chegar no meio de um registro
         logs = Path(pasta) / "logs"
         logs.mkdir(parents=True, exist_ok=True)
         self.arquivo = open(logs / f"{no}.jsonl", "a", encoding="utf-8")
