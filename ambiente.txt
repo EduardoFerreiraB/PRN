@@ -1,0 +1,5 @@
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+kernel 7.0.0-43-generic
+Python 3.14.4
+tmux: não instalado nesta máquina (necessário apenas para ./demo.sh)
+dependências Python: nenhuma (somente biblioteca padrão)

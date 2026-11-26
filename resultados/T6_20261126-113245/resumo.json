@@ -1,0 +1,35 @@
+{
+  "teste": "T6",
+  "id_execucao": "T6_20261126-113245",
+  "geradas": 10,
+  "unicas": 0,
+  "duplicatas_c": 0,
+  "envios_por_no": {
+    "S": 20,
+    "R1": 10,
+    "R2": 0,
+    "R3": 10,
+    "R4": 0
+  },
+  "envios_total": 40,
+  "encaminhamentos": 20,
+  "envios_sem_recepcao": {
+    "S": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+  },
+  "descartes": {
+    "descarte_ttl": 20
+  },
+  "descartes_por_no": {
+    "R2": {
+      "descarte_ttl": 10
+    },
+    "R4": {
+      "descarte_ttl": 10
+    }
+  },
+  "taxa_entrega": 0.0
+}

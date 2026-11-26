@@ -1,0 +1,2 @@
+11:32:45.847 C   no_iniciado (porta 50006)
+11:33:09.155 C   no_encerrado (SIGTERM)

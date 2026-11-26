@@ -1,0 +1,7 @@
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.389", "no": "R1", "acao": "no_iniciado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "porta 50002"}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.450", "no": "R1", "acao": "recebido", "origem": "S", "sequencia": 1, "remetente": "S", "proximo": null, "ttl": 2, "detalhe": null}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.450", "no": "R1", "acao": "envio_tentativa", "origem": "S", "sequencia": 1, "remetente": null, "proximo": "R2", "ttl": 1, "detalhe": null}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.450", "no": "R1", "acao": "envio_aceito", "origem": "S", "sequencia": 1, "remetente": null, "proximo": "R2", "ttl": 1, "detalhe": null}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.450", "no": "R1", "acao": "recebido", "origem": "S", "sequencia": 1, "remetente": "S", "proximo": null, "ttl": 2, "detalhe": null}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:09.450", "no": "R1", "acao": "descarte_duplicata", "origem": "S", "sequencia": 1, "remetente": "S", "proximo": null, "ttl": 2, "detalhe": "leitura já encaminhada"}
+{"id_execucao": "T7_20261126-113309", "horario": "2026-11-26T11:33:14.503", "no": "R1", "acao": "no_encerrado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "SIGTERM"}

@@ -1,0 +1,22 @@
+11:32:45.954 R4  no_iniciado (porta 50005)
+11:32:46.098 R4  recebido #1 ← R3 ttl=0
+11:32:46.098 R4  descarte_ttl #1 ← R3 ttl=0 (ttl esgotado)
+11:32:48.099 R4  recebido #2 ← R3 ttl=0
+11:32:48.099 R4  descarte_ttl #2 ← R3 ttl=0 (ttl esgotado)
+11:32:50.100 R4  recebido #3 ← R3 ttl=0
+11:32:50.100 R4  descarte_ttl #3 ← R3 ttl=0 (ttl esgotado)
+11:32:52.101 R4  recebido #4 ← R3 ttl=0
+11:32:52.101 R4  descarte_ttl #4 ← R3 ttl=0 (ttl esgotado)
+11:32:54.101 R4  recebido #5 ← R3 ttl=0
+11:32:54.102 R4  descarte_ttl #5 ← R3 ttl=0 (ttl esgotado)
+11:32:56.102 R4  recebido #6 ← R3 ttl=0
+11:32:56.102 R4  descarte_ttl #6 ← R3 ttl=0 (ttl esgotado)
+11:32:58.103 R4  recebido #7 ← R3 ttl=0
+11:32:58.103 R4  descarte_ttl #7 ← R3 ttl=0 (ttl esgotado)
+11:33:00.104 R4  recebido #8 ← R3 ttl=0
+11:33:00.104 R4  descarte_ttl #8 ← R3 ttl=0 (ttl esgotado)
+11:33:02.104 R4  recebido #9 ← R3 ttl=0
+11:33:02.105 R4  descarte_ttl #9 ← R3 ttl=0 (ttl esgotado)
+11:33:04.105 R4  recebido #10 ← R3 ttl=0
+11:33:04.105 R4  descarte_ttl #10 ← R3 ttl=0 (ttl esgotado)
+11:33:09.186 R4  no_encerrado (SIGTERM)
