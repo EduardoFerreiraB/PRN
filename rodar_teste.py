@@ -4,6 +4,7 @@ import sys
 import time
 from pathlib import Path
 
+import analisar
 from prn.registro import Registro, ler_eventos, nova_execucao
 
 RAIZ = Path(__file__).resolve().parent
@@ -103,6 +104,7 @@ def main():
         print(f"== {nome}: executando...", flush=True)
         pasta = executar_teste(nome, intervalo=args.intervalo)
         print(f"   resultados em {pasta}")
+        analisar.processar(pasta)
 
 
 if __name__ == "__main__":
