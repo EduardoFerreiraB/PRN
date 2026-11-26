@@ -1,0 +1,7 @@
+11:43:49.551 R1  no_iniciado (porta 50002)
+11:43:49.609 R1  recebido #1 ← S ttl=2
+11:43:49.609 R1  envio_tentativa #1 → R2 ttl=1
+11:43:49.609 R1  envio_aceito #1 → R2 ttl=1
+11:43:49.609 R1  recebido #1 ← S ttl=2
+11:43:49.609 R1  descarte_duplicata #1 ← S ttl=2 (leitura já encaminhada)
+11:43:54.664 R1  no_encerrado (SIGTERM)

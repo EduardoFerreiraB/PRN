@@ -1,0 +1,4 @@
+{"id_execucao": "T7_20261126-114349", "horario": "2026-11-26T11:43:49.449", "no": "C", "acao": "no_iniciado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "porta 50006"}
+{"id_execucao": "T7_20261126-114349", "horario": "2026-11-26T11:43:49.610", "no": "C", "acao": "recebido", "origem": "S", "sequencia": 1, "remetente": "R2", "proximo": null, "ttl": 0, "detalhe": null}
+{"id_execucao": "T7_20261126-114349", "horario": "2026-11-26T11:43:49.610", "no": "C", "acao": "entrega_unica", "origem": "S", "sequencia": 1, "remetente": "R2", "proximo": null, "ttl": 0, "detalhe": "temperatura 21.5"}
+{"id_execucao": "T7_20261126-114349", "horario": "2026-11-26T11:43:54.633", "no": "C", "acao": "no_encerrado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "SIGTERM"}

@@ -1,0 +1,2 @@
+{"id_execucao": "T6_20261126-114325", "horario": "2026-11-26T11:43:26.002", "no": "C", "acao": "no_iniciado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "porta 50006"}
+{"id_execucao": "T6_20261126-114325", "horario": "2026-11-26T11:43:49.316", "no": "C", "acao": "no_encerrado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "SIGTERM"}

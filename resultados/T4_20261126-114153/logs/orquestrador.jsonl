@@ -1,0 +1,4 @@
+{"id_execucao": "T4_20261126-114153", "horario": "2026-11-26T11:41:53.012", "no": "orquestrador", "acao": "teste_iniciado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "T4 intervalo=2.0s nos=S R1 R2 R3 R4 C"}
+{"id_execucao": "T4_20261126-114153", "horario": "2026-11-26T11:42:14.353", "no": "orquestrador", "acao": "no_desligado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "R2 encerrado (código 0)"}
+{"id_execucao": "T4_20261126-114153", "horario": "2026-11-26T11:42:14.353", "no": "orquestrador", "acao": "interrupcao_confirmada", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "desligados: R2"}
+{"id_execucao": "T4_20261126-114153", "horario": "2026-11-26T11:42:39.486", "no": "orquestrador", "acao": "teste_concluido", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": null}

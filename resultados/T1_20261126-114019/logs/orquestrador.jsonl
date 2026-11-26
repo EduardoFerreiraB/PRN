@@ -1,0 +1,2 @@
+{"id_execucao": "T1_20261126-114019", "horario": "2026-11-26T11:40:19.780", "no": "orquestrador", "acao": "teste_iniciado", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": "T1 intervalo=2.0s nos=S R1 R2 C"}
+{"id_execucao": "T1_20261126-114019", "horario": "2026-11-26T11:40:43.072", "no": "orquestrador", "acao": "teste_concluido", "origem": null, "sequencia": null, "remetente": null, "proximo": null, "ttl": null, "detalhe": null}

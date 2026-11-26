@@ -1,0 +1,5 @@
+11:43:49.508 R2  no_iniciado (porta 50003)
+11:43:49.610 R2  recebido #1 ← R1 ttl=1
+11:43:49.610 R2  envio_tentativa #1 → C ttl=0
+11:43:49.610 R2  envio_aceito #1 → C ttl=0
+11:43:54.648 R2  no_encerrado (SIGTERM)

@@ -1,0 +1,7 @@
+11:43:49.609 S   no_iniciado (porta 50001)
+11:43:49.609 S   leitura_gerada #1 ttl=3 (21.5)
+11:43:49.609 S   envio_tentativa #1 → R1 ttl=2
+11:43:49.609 S   envio_aceito #1 → R1 ttl=2
+11:43:49.609 S   envio_tentativa #1 → R1 ttl=2
+11:43:49.609 S   envio_aceito #1 → R1 ttl=2
+11:43:49.609 S   no_encerrado (fim das leituras)

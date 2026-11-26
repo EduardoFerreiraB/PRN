@@ -1,0 +1,4 @@
+11:43:49.449 C   no_iniciado (porta 50006)
+11:43:49.610 C   recebido #1 ← R2 ttl=0
+11:43:49.610 C   entrega_unica #1 ← R2 ttl=0 (temperatura 21.5)
+11:43:54.633 C   no_encerrado (SIGTERM)

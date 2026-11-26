@@ -1,0 +1,32 @@
+11:40:43.318 R3  no_iniciado (porta 50004)
+11:40:43.371 R3  recebido #1 ← S ttl=2
+11:40:43.371 R3  envio_tentativa #1 → R4 ttl=1
+11:40:43.371 R3  envio_aceito #1 → R4 ttl=1
+11:40:45.372 R3  recebido #2 ← S ttl=2
+11:40:45.372 R3  envio_tentativa #2 → R4 ttl=1
+11:40:45.372 R3  envio_aceito #2 → R4 ttl=1
+11:40:47.373 R3  recebido #3 ← S ttl=2
+11:40:47.373 R3  envio_tentativa #3 → R4 ttl=1
+11:40:47.373 R3  envio_aceito #3 → R4 ttl=1
+11:40:49.373 R3  recebido #4 ← S ttl=2
+11:40:49.374 R3  envio_tentativa #4 → R4 ttl=1
+11:40:49.374 R3  envio_aceito #4 → R4 ttl=1
+11:40:51.374 R3  recebido #5 ← S ttl=2
+11:40:51.374 R3  envio_tentativa #5 → R4 ttl=1
+11:40:51.375 R3  envio_aceito #5 → R4 ttl=1
+11:40:53.375 R3  recebido #6 ← S ttl=2
+11:40:53.375 R3  envio_tentativa #6 → R4 ttl=1
+11:40:53.375 R3  envio_aceito #6 → R4 ttl=1
+11:40:55.376 R3  recebido #7 ← S ttl=2
+11:40:55.376 R3  envio_tentativa #7 → R4 ttl=1
+11:40:55.376 R3  envio_aceito #7 → R4 ttl=1
+11:40:57.377 R3  recebido #8 ← S ttl=2
+11:40:57.377 R3  envio_tentativa #8 → R4 ttl=1
+11:40:57.377 R3  envio_aceito #8 → R4 ttl=1
+11:40:59.377 R3  recebido #9 ← S ttl=2
+11:40:59.378 R3  envio_tentativa #9 → R4 ttl=1
+11:40:59.378 R3  envio_aceito #9 → R4 ttl=1
+11:41:01.378 R3  recebido #10 ← S ttl=2
+11:41:01.379 R3  envio_tentativa #10 → R4 ttl=1
+11:41:01.379 R3  envio_aceito #10 → R4 ttl=1
+11:41:06.489 R3  no_encerrado (SIGTERM)

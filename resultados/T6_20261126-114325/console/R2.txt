@@ -1,0 +1,22 @@
+11:43:26.046 R2  no_iniciado (porta 50003)
+11:43:26.259 R2  recebido #1 ← R1 ttl=0
+11:43:26.259 R2  descarte_ttl #1 ← R1 ttl=0 (ttl esgotado)
+11:43:28.260 R2  recebido #2 ← R1 ttl=0
+11:43:28.260 R2  descarte_ttl #2 ← R1 ttl=0 (ttl esgotado)
+11:43:30.261 R2  recebido #3 ← R1 ttl=0
+11:43:30.261 R2  descarte_ttl #3 ← R1 ttl=0 (ttl esgotado)
+11:43:32.262 R2  recebido #4 ← R1 ttl=0
+11:43:32.262 R2  descarte_ttl #4 ← R1 ttl=0 (ttl esgotado)
+11:43:34.262 R2  recebido #5 ← R1 ttl=0
+11:43:34.263 R2  descarte_ttl #5 ← R1 ttl=0 (ttl esgotado)
+11:43:36.263 R2  recebido #6 ← R1 ttl=0
+11:43:36.264 R2  descarte_ttl #6 ← R1 ttl=0 (ttl esgotado)
+11:43:38.264 R2  recebido #7 ← R1 ttl=0
+11:43:38.265 R2  descarte_ttl #7 ← R1 ttl=0 (ttl esgotado)
+11:43:40.265 R2  recebido #8 ← R1 ttl=0
+11:43:40.265 R2  descarte_ttl #8 ← R1 ttl=0 (ttl esgotado)
+11:43:42.266 R2  recebido #9 ← R1 ttl=0
+11:43:42.266 R2  descarte_ttl #9 ← R1 ttl=0 (ttl esgotado)
+11:43:44.267 R2  recebido #10 ← R1 ttl=0
+11:43:44.267 R2  descarte_ttl #10 ← R1 ttl=0 (ttl esgotado)
+11:43:49.331 R2  no_encerrado (SIGTERM)

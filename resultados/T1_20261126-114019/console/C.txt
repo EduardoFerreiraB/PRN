@@ -1,0 +1,22 @@
+11:40:19.813 C   no_iniciado (porta 50006)
+11:40:19.968 C   recebido #1 ← R2 ttl=0
+11:40:19.968 C   entrega_unica #1 ← R2 ttl=0 (temperatura 21.9)
+11:40:21.969 C   recebido #2 ← R2 ttl=0
+11:40:21.970 C   entrega_unica #2 ← R2 ttl=0 (temperatura 32.3)
+11:40:23.970 C   recebido #3 ← R2 ttl=0
+11:40:23.971 C   entrega_unica #3 ← R2 ttl=0 (temperatura 22.8)
+11:40:25.971 C   recebido #4 ← R2 ttl=0
+11:40:25.972 C   entrega_unica #4 ← R2 ttl=0 (temperatura 33.7)
+11:40:27.972 C   recebido #5 ← R2 ttl=0
+11:40:27.972 C   entrega_unica #5 ← R2 ttl=0 (temperatura 20.4)
+11:40:29.973 C   recebido #6 ← R2 ttl=0
+11:40:29.973 C   entrega_unica #6 ← R2 ttl=0 (temperatura 22.6)
+11:40:31.973 C   recebido #7 ← R2 ttl=0
+11:40:31.974 C   entrega_unica #7 ← R2 ttl=0 (temperatura 25.5)
+11:40:33.974 C   recebido #8 ← R2 ttl=0
+11:40:33.975 C   entrega_unica #8 ← R2 ttl=0 (temperatura 33.2)
+11:40:35.975 C   recebido #9 ← R2 ttl=0
+11:40:35.976 C   entrega_unica #9 ← R2 ttl=0 (temperatura 25.3)
+11:40:37.976 C   recebido #10 ← R2 ttl=0
+11:40:37.977 C   entrega_unica #10 ← R2 ttl=0 (temperatura 28.9)
+11:40:43.026 C   no_encerrado (SIGTERM)

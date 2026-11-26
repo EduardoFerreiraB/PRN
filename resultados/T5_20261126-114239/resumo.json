@@ -1,0 +1,28 @@
+{
+  "teste": "T5",
+  "id_execucao": "T5_20261126-114239",
+  "intervalo": 2.0,
+  "inicio": "2026-11-26T11:42:39.494",
+  "geradas": 20,
+  "unicas": 10,
+  "duplicatas_c": 10,
+  "envios_por_no": {
+    "S": 40,
+    "R1": 20,
+    "R2": 10,
+    "R3": 20,
+    "R4": 10
+  },
+  "envios_total": 100,
+  "encaminhamentos": 60,
+  "envios_sem_recepcao": {
+    "S": 0,
+    "R1": 10,
+    "R2": 0,
+    "R3": 10,
+    "R4": 0
+  },
+  "descartes": {},
+  "descartes_por_no": {},
+  "taxa_entrega": 50.0
+}

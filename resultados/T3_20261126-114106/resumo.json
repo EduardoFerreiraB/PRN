@@ -1,0 +1,28 @@
+{
+  "teste": "T3",
+  "id_execucao": "T3_20261126-114106",
+  "intervalo": 2.0,
+  "inicio": "2026-11-26T11:41:06.526",
+  "geradas": 20,
+  "unicas": 20,
+  "duplicatas_c": 10,
+  "envios_por_no": {
+    "S": 40,
+    "R1": 10,
+    "R2": 10,
+    "R3": 20,
+    "R4": 20
+  },
+  "envios_total": 100,
+  "encaminhamentos": 60,
+  "envios_sem_recepcao": {
+    "S": 10,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+  },
+  "descartes": {},
+  "descartes_por_no": {},
+  "taxa_entrega": 100.0
+}

@@ -1,0 +1,34 @@
+{
+  "teste": "T7",
+  "id_execucao": "T7_20261126-114349",
+  "intervalo": 2.0,
+  "inicio": "2026-11-26T11:43:49.415",
+  "geradas": 1,
+  "unicas": 1,
+  "duplicatas_c": 0,
+  "envios_por_no": {
+    "S": 2,
+    "R1": 1,
+    "R2": 1,
+    "R3": 0,
+    "R4": 0
+  },
+  "envios_total": 4,
+  "encaminhamentos": 2,
+  "envios_sem_recepcao": {
+    "S": 0,
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+  },
+  "descartes": {
+    "descarte_duplicata": 1
+  },
+  "descartes_por_no": {
+    "R1": {
+      "descarte_duplicata": 1
+    }
+  },
+  "taxa_entrega": 100.0
+}
